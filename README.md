@@ -1,7 +1,5 @@
 # Badge hunt: official green vocabulary
 
-**Track:** Module 7 — Green tech · **When:** Week 8, Day 1 · **Status:** Optional / Extra
-
 This repository contains everything you need for this lab.
 
 ## Files
